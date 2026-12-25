@@ -1,1 +1,7 @@
 themes/next/
+
+# 编辑器/备份临时文件
+*.bak
+*.swp
+*.swo
+.*.swp
