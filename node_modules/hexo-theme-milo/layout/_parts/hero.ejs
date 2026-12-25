@@ -1,0 +1,14 @@
+<% const heroName = config.author || config.title; %>
+<% const heroSlogan = Array.isArray(theme.uiux.slogan) ? theme.uiux.slogan.join(' ') : theme.uiux.slogan; %>
+<section class="hero-card">
+  <% if (theme.img.avatar) { %>
+  <div class="hero-avatar">
+    <img src="<%= url_for(theme.img.avatar) %>" alt="<%= heroName %>" width="120" height="120" loading="eager">
+  </div>
+  <% } %>
+  <h1 class="hero-name"><%= heroName %></h1>
+  <% if (heroSlogan) { %>
+  <p class="hero-slogan"><%= heroSlogan %></p>
+  <% } %>
+  <%- partial('_parts/social') %>
+</section>
