@@ -1,6 +1,6 @@
 /* ===== 大背景：只设图片，颜色交给模式规则 ===== */
 body {
-  background-image: url('/images/bg2turtle2.jpeg');
+  background-image: url('/images/small-bgb01pig.jpeg');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -12,14 +12,14 @@ html[data-mode="light"] body,
 html:not([data-mode="dark"]) body {
   background-color: #f8f8f8;
   background-image: linear-gradient(rgba(255,255,255,.60), rgba(255,255,255,.60)),
-                    url('/images/bg8.jpeg');
+                    url('/images/small-bgw05dounai.jpeg');
 }
 
 /* 深色模式：黑色遮罩 + 深色兜底底 */
 html[data-mode="dark"] body {
   background-color: #181b20;
   background-image: linear-gradient(rgba(0,0,0,.40), rgba(0,0,0,.40)),
-                    url('/images/bg2turtle2.jpeg');
+                    url('/images/small-bgb01pig.jpeg');
 }
 
 /* ===== 顶部导航半透明（覆盖 Milo 的 --glass） ===== */
@@ -463,4 +463,111 @@ html[data-mode="dark"] .hero-card .profile-social a {
 }
 .giscus {
   min-height: 160px;
+}
+
+
+/* ===== 文章可选字体样式 ===== */
+
+/* ===== 文章可选字体类 ===== */
+
+/* 英文诗歌正文：Cormorant Garamond 细体 */
+.poem-en {
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  font-weight: 300;
+  font-size: 1.15em;
+  line-height: 1.65;
+  text-align: left;
+  letter-spacing: 0.02em;
+  white-space: pre-wrap;
+  margin: 2em 0;
+}
+
+/* 英文诗歌备选：Alegreya 文学衬线 */
+.poem-en-alt {
+  font-family: 'Alegreya', Georgia, 'Times New Roman', serif;
+  font-weight: 400;
+  font-size: 1.1em;
+  line-height: 1;
+  text-align: left;
+  white-space: pre-wrap;
+  margin: 2em 0;
+}
+
+/* 英文正式标题：Cinzel 罗马碑刻风 */
+.title-en {
+  font-family: 'Cinzel', Georgia, 'Times New Roman', serif;
+  font-weight: 700;
+  font-size: 1.5em;
+  line-height: 1.4;
+  text-align: center;
+  letter-spacing: 0.04em;
+  margin: 1.5em 0 1em;
+}
+
+/* 英文现代标题：Montserrat 无衬线 */
+.title-en-modern {
+  font-family: 'Montserrat', -apple-system, sans-serif;
+  font-weight: 700;
+  font-size: 1.4em;
+  line-height: 1.4;
+  letter-spacing: 0.02em;
+  margin: 1.5em 0 1em;
+}
+
+/* 英文正文/引用：Fira Sans */
+.body-en {
+  font-family: 'Fira Sans', -apple-system, sans-serif;
+  font-weight: 400;
+  font-size: 1em;
+  line-height: 1.8;
+  margin: 1.5em 0;
+}
+
+/* 中文诗歌：系统楷体，零加载成本 */
+.poem-zh {
+  font-family: 'KaiTi', '楷体', 'STKaiti', '华文楷体', 'Songti SC', '宋体', serif;
+  font-size: 0.9em;
+  line-height: 1.0;
+  text-align: left;
+  white-space: pre-wrap;
+  margin: 0.6em 0 2em;
+  color: var(--text)
+}
+
+/* 诗歌作者署名：靠左、小字 */
+.poem-author {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-weight: 400;
+  font-size: 0.9em;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+  margin: 1.2em 0 0;
+}
+
+/* 原文出处：靠右，与作者名之间隔约两行 */
+.poem-source {
+  font-size: 0.85em;
+  text-align: right;
+  margin: 2.6em 0 0;
+}
+.poem-source a {
+  color: var(--muted);
+  text-decoration: none;
+  border-bottom: 1px dotted currentColor;
+}
+.poem-source a:hover {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+
+/* 翻译者署名：靠左、小字、正体 */
+.poem-translator {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-weight: 400;
+  font-size: 0.9em;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+  margin: 1.2em 0 0;
 }
